@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @rvsubbu
 - 👀 I’m interested in web development, specifically golang projects and python projects
-- 🌱 I’m currently learning ML
 - 💞️ I’m looking to collaborate on golang projects
 - 📫 How to reach me - rv.subbu@gmail.com
 
