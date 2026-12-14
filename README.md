@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @rvsubbu
-- 👀 I’m interested in web development, specifically golang projects and python projects
+- 👀 Software engineer: Go, Kafka, observability, and security tooling. Writing about AI-assisted coding
 - 💞️ I’m looking to collaborate on golang projects
 - 📫 How to reach me - rv.subbu@gmail.com
 
